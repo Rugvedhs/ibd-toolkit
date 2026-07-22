@@ -2,7 +2,10 @@
 
 Free, offline, no-account tools for people living with Crohn's disease and
 inflammatory bowel disease. Fully client-side: no backend, no accounts, no
-AI-generated content.
+AI-generated content, and nothing typed into a tool is ever transmitted
+anywhere. The site does run anonymous, cookie-free page-view analytics
+(GoatCounter) to see which tools get used; that's the only network call
+outside of loading the page itself.
 
 ## Running it
 

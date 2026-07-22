@@ -21,9 +21,10 @@ export function renderShell(app: HTMLElement): HTMLElement {
       <footer class="shell-footer">
         <div class="shell-footer-inner">
           <p>
-            Runs entirely on your device. No backend, no account, and nothing you enter
-            is transmitted anywhere. Every result here is a calculation or a template
-            matched to a cited source, never generated text.
+            No backend, no account, and nothing you type into a tool is ever transmitted
+            anywhere. Every result here is a calculation or a template matched to a cited
+            source, never generated text. Anonymous, cookie-free page-view analytics
+            (GoatCounter) track which pages are visited, not what you enter.
           </p>
         </div>
       </footer>
