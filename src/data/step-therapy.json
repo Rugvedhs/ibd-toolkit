@@ -1,0 +1,887 @@
+[
+  {
+    "code": "AL",
+    "name": "Alabama",
+    "hasLaw": false,
+    "sourceUrl": "https://aldoi.gov/legal/CodeofAlabama.aspx",
+    "notes": "No step therapy override statute was identified in the Alabama Insurance Code or in secondary trackers of state step therapy legislation.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "AK",
+    "name": "Alaska",
+    "hasLaw": false,
+    "sourceUrl": "https://www.akleg.gov/basis/statutes.asp",
+    "notes": "No step therapy override statute was identified in Alaska Statutes Title 21 (Insurance) or in secondary trackers of state step therapy legislation.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "AZ",
+    "name": "Arizona",
+    "hasLaw": true,
+    "citation": "Ariz. Rev. Stat. §§ 20-3651 to 20-3654",
+    "sourceUrl": "https://www.azleg.gov/ars/20/03654.htm",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause a serious adverse reaction or physical or mental harm",
+      "The required drug is expected to be ineffective based on your known clinical characteristics"
+    ],
+    "planTypesCovered": "State-regulated health care plans subject to Arizona insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "If the request is incomplete, the insurer must say so within 72 hours (24 for exigent circumstances) and then has another 72 hours (24 for exigent circumstances) after receiving the missing information to decide.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "AR",
+    "name": "Arkansas",
+    "hasLaw": true,
+    "citation": "Ark. Code Ann. §§ 23-79-2101 to 23-79-2105",
+    "sourceUrl": "https://law.justia.com/codes/arkansas/title-23/subtitle-3/chapter-79/subchapter-21/section-23-79-2104/",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause an adverse reaction or harm",
+      "The required drug is expected to be ineffective based on your clinical characteristics",
+      "You already tried the required drug (or a similar one) and it was discontinued for lack of efficacy, diminished effect, or an adverse event",
+      "The required drug is not in your best interest based on medical necessity",
+      "You are stable on a drug selected by your provider"
+    ],
+    "planTypesCovered": "State-regulated health benefit plans subject to Arkansas insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are generally not covered by this state statute, though Arkansas has separately extended some PBM regulations to self-funded plans in litigation-contested rules.",
+    "notes": "Enacted as Act 97 of 2021. The statute text reviewed did not confirm whether a missed deadline results in automatic approval.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "CA",
+    "name": "California",
+    "hasLaw": true,
+    "citation": "Cal. Health & Safety Code §§ 1367.206, 1367.241",
+    "sourceUrl": "https://law.justia.com/codes/california/2021/code-hsc/division-2/chapter-2-2/article-5/section-1367-206/",
+    "standardResponseHours": 120,
+    "standardResponseNote": "5 business days for standard requests",
+    "urgentResponseHours": 72,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is inconsistent with good professional practice for medically necessary care, considering your needs and medical history and your provider's professional judgment",
+      "The required drug is contraindicated or expected to cause adverse reactions"
+    ],
+    "planTypesCovered": "State-regulated health care service plans and health insurers.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Urgent requests must be decided within 72 hours; decisions must be communicated to the provider within 24 hours of being made. A determination not made within the required timeframe is deemed approved.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "CO",
+    "name": "Colorado",
+    "hasLaw": true,
+    "citation": "Colo. Rev. Stat. § 10-16-145",
+    "sourceUrl": "https://law.justia.com/codes/colorado/title-10/health-care-coverage/article-16/part-1/section-10-16-145/",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause an adverse reaction or harm",
+      "The required drug is expected to be ineffective based on your known clinical characteristics",
+      "You already tried the required drug (or one in the same pharmacologic class or with the same mechanism of action) under a current or previous plan, and it was discontinued for lack of efficacy or effectiveness, diminished effect, or an adverse event"
+    ],
+    "planTypesCovered": "State-regulated carriers and health benefit plans subject to Colorado insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "If a request is incomplete, the carrier must notify the provider within 72 hours (24 for exigent circumstances) that more information is needed.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "CT",
+    "name": "Connecticut",
+    "hasLaw": true,
+    "citation": "Conn. Gen. Stat. §§ 38a-510, 38a-544",
+    "sourceUrl": "https://law.justia.com/codes/connecticut/title-38a/chapter-700c/section-38a-510/",
+    "standardResponseHours": 0,
+    "standardResponseNote": "\"Expeditiously\"; the statute text reviewed does not specify a fixed number of hours",
+    "urgentResponseHours": 0,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug has already been ineffective for treating your condition",
+      "The required drug is expected to be ineffective based on your known physical or mental characteristics",
+      "The required drug will cause or is likely to cause an adverse reaction or physical harm",
+      "The required drug is not in your best interest based on medical necessity"
+    ],
+    "planTypesCovered": "State-regulated individual and group health insurance policies.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Connecticut also bars step therapy for any single drug for more than 60 days, and bars it entirely for FDA-indicated stage IV metastatic cancer drugs.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "DE",
+    "name": "Delaware",
+    "hasLaw": true,
+    "citation": "Del. Code Ann. tit. 18, § 3381",
+    "sourceUrl": "https://law.justia.com/codes/delaware/title-18/chapter-33/subchapter-ii/section-3381/",
+    "standardResponseHours": 48,
+    "standardResponseNote": "2 business days of receipt",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "A step therapy exception determination is warranted based on the clinical documentation submitted by your prescriber"
+    ],
+    "planTypesCovered": "State-regulated insurers, health services corporations, and health plans subject to Delaware insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "A determination not granted or denied in writing within the 2-business-day window is deemed granted. The statute text reviewed states the general standard for granting an exception without listing itemized clinical criteria as explicitly as some other states.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "FL",
+    "name": "Florida",
+    "hasLaw": true,
+    "citation": "Fla. Stat. § 627.42393",
+    "sourceUrl": "https://law.justia.com/codes/florida/title-xxxvii/chapter-627/part-ii/section-627-42393/",
+    "standardResponseHours": 0,
+    "standardResponseNote": "Within a \"reasonable time\"; the statute text reviewed does not specify a fixed number of hours or days",
+    "urgentResponseHours": 0,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "You already completed a step therapy protocol for the same drug under a different health plan, and that plan paid for the requested drug within the preceding 90 days"
+    ],
+    "planTypesCovered": "State-regulated health insurers subject to Florida insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Florida's statute is structured differently from most other states reviewed: rather than listing clinical grounds like contraindication or prior treatment failure, the exception criterion found in the text reviewed is based on having already satisfied step therapy under a prior plan. Insurers must publish their exemption request procedure and give a written, clinically reasoned denial with appeal instructions.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "GA",
+    "name": "Georgia",
+    "hasLaw": true,
+    "citation": "Ga. Code Ann. § 33-24-59.25",
+    "sourceUrl": "https://law.justia.com/codes/georgia/title-33/chapter-24/article-1/section-33-24-59-25/",
+    "standardResponseHours": 48,
+    "standardResponseNote": "2 business days for non-urgent situations",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will cause an adverse reaction or physical or mental harm",
+      "The required drug is expected to be ineffective based on your known clinical condition",
+      "You already tried the required drug (or one in the same pharmacological class or with the same mechanism of action) under your current or immediately preceding health plan, and it was discontinued for lack of efficacy, diminished effect, or an adverse event",
+      "You are currently receiving a positive therapeutic outcome on a different drug for the same condition, and switching is expected to be ineffective or cause harm"
+    ],
+    "planTypesCovered": "State-regulated health benefit plans subject to Georgia insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "If the health benefit plan does not respond within the required timeframe, the exception or appeal is deemed approved. Drug samples do not count as a trial of the preferred drug for purposes of these criteria. Georgia separately prohibits step therapy for FDA-indicated stage IV metastatic cancer treatment.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "HI",
+    "name": "Hawaii",
+    "hasLaw": false,
+    "sourceUrl": "https://cca.hawaii.gov/ins/hrs/",
+    "notes": "No comprehensive step therapy override statute was identified in Hawaii Revised Statutes Title 24 (Insurance). Hawaii has considered narrower step therapy bills (for example, exempting stage II+ cancer patients) but the research reviewed did not confirm any of these were enacted.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "ID",
+    "name": "Idaho",
+    "hasLaw": false,
+    "sourceUrl": "https://legislature.idaho.gov/statutesrules/idstat/title41/",
+    "notes": "No step therapy override statute was identified in Idaho Code Title 41 (Insurance) or in secondary trackers of state step therapy legislation.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "IL",
+    "name": "Illinois",
+    "hasLaw": true,
+    "citation": "215 ILCS 134/87 and 215 ILCS 134/45.1",
+    "sourceUrl": "https://ilga.gov/documents/legislation/ilcs/documents/021501340K87.htm",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "You already tried the required drug (or an alternative) and it failed or caused intolerance",
+      "The required drug is contraindicated or clinically inappropriate for you"
+    ],
+    "planTypesCovered": "State-regulated health carriers subject to the Illinois Managed Care Reform and Patient Rights Act.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute. Medicaid managed care plans remain subject to step therapy for non-preferred drugs even after the 2026 change described below.",
+    "notes": "Beginning January 1, 2026, Illinois goes further than most states: no utilization review program or policy may impose step therapy requirements at all, rather than merely requiring an exception process.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "IN",
+    "name": "Indiana",
+    "hasLaw": true,
+    "citation": "Ind. Code § 27-8-5-30",
+    "sourceUrl": "https://www.lawserver.com/law/state/indiana/in-code/indiana_code_27-8-5-30",
+    "standardResponseHours": 72,
+    "standardResponseNote": "3 business days for non-urgent situations",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause an adverse reaction or physical or mental harm",
+      "You already tried the required drug (or one in the same pharmacologic class or with the same mechanism of action) and it was discontinued for lack of efficacy or effectiveness"
+    ],
+    "planTypesCovered": "State-regulated insurers subject to Indiana insurance law (a parallel provision, Ind. Code § 27-13-7-23, covers HMOs, and Ind. Code § 5-10-8-17 covers the state employee plan).",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "The urgent-care timeline is 1 business day, not a 24-hour clock, which can run longer than 24 hours over a weekend. Insurers must publish their exception-request procedure on their website.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "IA",
+    "name": "Iowa",
+    "hasLaw": true,
+    "citation": "Iowa Code § 514F.7",
+    "sourceUrl": "https://www.legis.iowa.gov/docs/code/514F.7.pdf",
+    "standardResponseHours": 240,
+    "standardResponseNote": "10 calendar days for nonurgent requests",
+    "urgentResponseHours": 48,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated according to its prescribing information",
+      "Based on a documented prior adverse event or a documented medical condition, the required drug is likely to cause an adverse reaction, reduce your ability to perform daily activities, or cause physical or mental harm"
+    ],
+    "planTypesCovered": "State-regulated health carriers and health benefit plans subject to Iowa insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Iowa's response deadlines are notably longer than most states reviewed: 48 hours for urgent requests (versus 24 hours elsewhere) and 10 calendar days for standard requests (versus 72 hours or a few business days elsewhere).",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "KS",
+    "name": "Kansas",
+    "hasLaw": false,
+    "sourceUrl": "https://www.kdhe.ks.gov/224/Step-Therapy",
+    "notes": "Kansas has step therapy rules for its Medicaid program (KanCare), including a class-specific clinical criteria and exception process, but the research reviewed did not identify a step therapy override statute applying to private, commercial insurance in Kansas.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "KY",
+    "name": "Kentucky",
+    "hasLaw": true,
+    "citation": "Ky. Rev. Stat. Ann. § 304.17A-163",
+    "sourceUrl": "https://apps.legislature.ky.gov/law/statutes//statute.aspx?id=54758",
+    "standardResponseHours": 48,
+    "standardResponseNote": "48 hours of receipt",
+    "urgentResponseHours": 48,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated for you"
+    ],
+    "planTypesCovered": "State-regulated health benefit plans subject to Kentucky insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "The 48-hour deadline also applies to a written internal appeal of a denied step therapy exception. The research reviewed confirmed contraindication as a ground for exception but did not fully enumerate every additional criterion in the statute; treat this list as incomplete rather than exhaustive.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "LA",
+    "name": "Louisiana",
+    "hasLaw": true,
+    "citation": "La. Rev. Stat. Ann. § 22:1053",
+    "sourceUrl": "https://law.justia.com/codes/louisiana/revised-statutes/title-22/rs-22-1053/",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause an adverse reaction or harm",
+      "The required drug is expected to be ineffective",
+      "You already tried the required drug and it was discontinued for lack of efficacy",
+      "The required drug is not in your best interest based on medical necessity",
+      "You are receiving a positive therapeutic outcome on your current treatment"
+    ],
+    "planTypesCovered": "State-regulated health coverage plans that include prescription drug benefits, subject to Louisiana insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "If the health coverage plan fails to meet the response deadline, the override request is considered approved. Louisiana separately bars step therapy for FDA- or NCCN-Compendium-indicated, evidence-supported treatment of stage-four metastatic cancer.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "MD",
+    "name": "Maryland",
+    "hasLaw": true,
+    "citation": "Md. Code Ann., Ins. § 15-142",
+    "sourceUrl": "https://law.justia.com/codes/maryland/insurance/title-15/subtitle-1/section-15-142/",
+    "standardResponseHours": 0,
+    "standardResponseNote": "The statute text reviewed does not specify a fixed number of hours or days",
+    "urgentResponseHours": 0,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause an adverse reaction, based on the prescriber's professional judgment",
+      "The required drug is expected to be ineffective based on your known clinical characteristics",
+      "You are stable on a prescription drug prescribed for the condition while covered under your plan",
+      "You already tried the required drug previously"
+    ],
+    "planTypesCovered": "State-regulated entities subject to Maryland insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Maryland separately bars step therapy for FDA- or NCCN-Compendium-indicated, evidence-supported treatment of stage-four metastatic cancer. Insurers must clearly describe their exception request process and the documentation needed for a complete request.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "MI",
+    "name": "Michigan",
+    "hasLaw": false,
+    "sourceUrl": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-500-3406t",
+    "notes": "MCL 500.3406t, the statute a 2023 reform bill (HB 5339) would have amended to add step therapy override provisions, is itself only about synchronizing an enrollee's multiple maintenance prescription drug refill dates and does not address step therapy. HB 5339 did not pass. A further bill (HB 5988) was reintroduced in 2026 specifically because Michigan patients still lack these protections.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "MN",
+    "name": "Minnesota",
+    "hasLaw": true,
+    "citation": "Minn. Stat. § 62Q.184",
+    "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/62Q.184",
+    "standardResponseHours": 120,
+    "standardResponseNote": "5 days of receipt of a complete request",
+    "urgentResponseHours": 72,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated per its prescribing information, or would cause adverse reactions, reduce your functional ability, or otherwise harm you",
+      "You already tried the required drug (or one in the same class or mechanism) under your current or previous plan for a sufficient trial period, and it was discontinued for lack of effectiveness or an adverse event",
+      "You are currently benefiting from the drug on your current or immediately preceding plan, and changing it is expected to be ineffective or harmful"
+    ],
+    "planTypesCovered": "State-regulated health plan companies, plus county-based purchasing plans and integrated health partnerships under Minnesota's public health programs.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Minnesota separately bars step therapy for FDA- or NCCN-Compendium-indicated, evidence-supported treatment of stage-four metastatic cancer, under a different section (62Q.1841).",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "MS",
+    "name": "Mississippi",
+    "hasLaw": true,
+    "citation": "Miss. Code Ann. § 83-9-36",
+    "sourceUrl": "https://law.justia.com/codes/mississippi/title-83/chapter-9/accident-and-health-insurance/section-83-9-36/",
+    "standardResponseHours": 0,
+    "standardResponseNote": "The current statute text reviewed requires an \"expeditious\" decision without a fixed number of hours or days",
+    "urgentResponseHours": 0,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is expected to be ineffective based on your known relevant physical or mental characteristics",
+      "The required drug will cause or is likely to cause an adverse reaction or other physical harm"
+    ],
+    "planTypesCovered": "State-regulated insurers subject to Mississippi insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "A step therapy protocol may not run longer than 30 days (37 if the drug needs more time to show effect) once the prescriber deems it clinically ineffective. Pending legislation reviewed (not yet confirmed enacted) would add fixed 72-hour and 1-business-day deadlines.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "MO",
+    "name": "Missouri",
+    "hasLaw": true,
+    "citation": "Mo. Rev. Stat. § 376.2034",
+    "sourceUrl": "https://law.justia.com/codes/missouri/2019/title-xxiv/chapter-376/section-376-2034/",
+    "standardResponseHours": 0,
+    "standardResponseNote": "The statute text reviewed does not specify a fixed number of hours or days",
+    "urgentResponseHours": 0,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "You already tried the required drug under your current or a previous plan, and it was discontinued for lack of efficacy or effectiveness, diminished effect, or an adverse event",
+      "Your treating provider attests that coverage of the prescribed drug is necessary to save your life"
+    ],
+    "planTypesCovered": "State-regulated health carriers and health benefit plans subject to Missouri insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Insurers must post their exception-request process, including required documentation, on their website.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "MT",
+    "name": "Montana",
+    "hasLaw": false,
+    "sourceUrl": "https://law.justia.com/codes/montana/title-33/chapter-22/part-1/section-33-22-127/",
+    "notes": "Montana Code § 33-22-127 bars step therapy and prior authorization only for oral therapy prescribed to treat opioid use disorder. No general step therapy override statute covering other conditions or medications was identified in Montana law.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "NE",
+    "name": "Nebraska",
+    "hasLaw": true,
+    "citation": "Neb. Rev. Stat. § 44-7,115",
+    "sourceUrl": "https://nebraskalegislature.gov/laws/statutes.php?statute=44-7%2C115",
+    "standardResponseHours": 120,
+    "standardResponseNote": "5 business days for non-emergency requests",
+    "urgentResponseHours": 72,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated for you",
+      "Based on a documented adverse event or medical condition, the required drug is likely to cause an adverse reaction, physical or mental harm, or decreased functional ability",
+      "The required drug is expected to be ineffective based on your clinical characteristics, your prescriber's judgment, or your documented experience with the drug"
+    ],
+    "planTypesCovered": "State-regulated health carriers and utilization review organizations subject to Nebraska insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Enacted via LB 337 (2021). If the insurer does not respond within the applicable timeframe, the exception is deemed granted.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "NV",
+    "name": "Nevada",
+    "hasLaw": true,
+    "citation": "Nev. Rev. Stat. § 695G.1639",
+    "sourceUrl": "https://www.leg.state.nv.us/nrs/nrs-695g.html",
+    "standardResponseHours": 48,
+    "standardResponseNote": "2 business days after the request is made",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "Each drug required earlier in the step therapy protocol is contraindicated or will likely cause an adverse reaction",
+      "You already tried the required drug and it was discontinued for lack of efficacy",
+      "The required drug is not in your best interest based on medical necessity",
+      "You are stable on a drug selected by your attending practitioner for the condition, regardless of which plan covered you when you started that drug"
+    ],
+    "planTypesCovered": "Managed care organizations subject to Nevada insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "If the organization does not respond within the required timeframe, the exemption request is deemed granted.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "NH",
+    "name": "New Hampshire",
+    "hasLaw": false,
+    "sourceUrl": "https://gc.nh.gov/rsa/html/indexes/default.aspx",
+    "notes": "No step therapy override statute was identified in New Hampshire's Revised Statutes Annotated or in secondary trackers of state step therapy legislation.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "NJ",
+    "name": "New Jersey",
+    "hasLaw": true,
+    "citation": "N.J. P.L. 2025, c. 50 (A1825)",
+    "sourceUrl": "https://pub.njleg.gov/bills/2024/AL25/50_.HTM",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours for non-urgent requests",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug could cause an adverse reaction",
+      "The required drug is expected to be ineffective",
+      "The required drug is otherwise inappropriate for your specific medical condition"
+    ],
+    "planTypesCovered": "State-regulated health plans, including NJ FamilyCare (Medicaid), the State Health Benefits Program, and the School Employees' Health Benefits Program.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Enacted March 24, 2025, effective January 1, 2026. Plans must publish their clinical review criteria and report exception approval/denial statistics.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "NM",
+    "name": "New Mexico",
+    "hasLaw": true,
+    "citation": "N.M. Stat. Ann. § 59A-46-52.1 (HMOs); parallel provisions at §§ 59A-22-53.1 and 59A-47-47.1",
+    "sourceUrl": "https://law.justia.com/codes/new-mexico/2019/chapter-59a/article-46/section-59a-46-52-1/",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 72,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause an adverse reaction or physical or mental harm",
+      "The required drug is expected to be ineffective based on your known clinical characteristics",
+      "You already tried the required drug under your current or previous health coverage"
+    ],
+    "planTypesCovered": "State-regulated HMOs, health insurance contracts, and nonprofit health care plans subject to New Mexico insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "The carrier must authorize continued coverage of the drug you are already on while your exception request is pending.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "NC",
+    "name": "North Carolina",
+    "hasLaw": true,
+    "citation": "N.C. Gen. Stat. § 58-3-221",
+    "sourceUrl": "https://triagecancer.org/state-laws/health-insurance-step-therapy",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug will likely cause an adverse reaction",
+      "The required drug is expected to be ineffective",
+      "You already tried the required drug"
+    ],
+    "planTypesCovered": "Insurance contracts issued, renewed, or amended in North Carolina on or after October 1, 2020.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "The research reviewed could not locate the official North Carolina General Statutes text directly; the criteria and timelines here come from a secondary summary and should be treated as less firmly verified than entries sourced from official state code sites.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "ND",
+    "name": "North Dakota",
+    "hasLaw": true,
+    "citation": "N.D. Cent. Code § 19-02.1-16.3",
+    "sourceUrl": "https://ndlegis.gov/cencode/t19c02-1.html",
+    "standardResponseHours": 0,
+    "standardResponseNote": "The research reviewed did not confirm a specific number of hours or days for North Dakota; do not assume the common 72-hour standard applies here without checking the statute directly",
+    "urgentResponseHours": 0,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated according to the manufacturer's prescribing information",
+      "Based on a documented adverse event or medical condition, the required drug is likely to cause an adverse reaction or physical or mental harm"
+    ],
+    "planTypesCovered": "State-regulated health carriers, health benefit plans, pharmacy benefits managers, and utilization review agents subject to North Dakota insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "This entry is less complete than others in this list: the response-time deadline could not be confirmed against the statute text directly and is deliberately left unstated rather than guessed.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "OH",
+    "name": "Ohio",
+    "hasLaw": true,
+    "citation": "Ohio Rev. Code Ann. § 3901.832",
+    "sourceUrl": "https://codes.ohio.gov/ohio-revised-code/section-3901.832",
+    "standardResponseHours": 240,
+    "standardResponseNote": "10 calendar days for non-urgent requests",
+    "urgentResponseHours": 48,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated per FDA prescribing information for you",
+      "You already tried the required drug (or an AB-rated equivalent) and it was discontinued for lack of efficacy, diminished effect, or an adverse event",
+      "You are stable on a drug selected by your provider for the condition, regardless of prior step therapy protocols"
+    ],
+    "planTypesCovered": "State-regulated health plan issuers and utilization review organizations subject to Ohio insurance law. A parallel provision, Ohio Rev. Code § 5164.7514, covers Ohio Medicaid.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "If the deadline is missed for either the initial request or an appeal, the exemption is deemed granted.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "OK",
+    "name": "Oklahoma",
+    "hasLaw": true,
+    "citation": "Okla. Stat. tit. 63, § 7330",
+    "sourceUrl": "https://law.justia.com/codes/oklahoma/title-63/section-63-7330/",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required treatment has not been shown to be as effective as other available options for your disease or condition, based on clinical indications, guidelines, or peer-reviewed evidence",
+      "The required treatment has prevented, or is likely to prevent, you from safely performing your occupational responsibilities or daily activities",
+      "Your disease is classified as life-threatening"
+    ],
+    "planTypesCovered": "State-regulated health insurance plans subject to Oklahoma insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "If the plan fails to respond within the required time, the exception or appeal is deemed granted.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "OR",
+    "name": "Oregon",
+    "hasLaw": true,
+    "citation": "Or. Rev. Stat. § 743B.602",
+    "sourceUrl": "https://oregon.public.law/statutes/ors_743b.602",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 72,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will cause a clinically predictable adverse reaction",
+      "The required drug is expected to be ineffective based on your known clinical characteristics",
+      "You already tried the required drug (or one in the same pharmacologic class or with the same mechanism of action) and it was discontinued for lack of efficacy, diminished effect, or an adverse event",
+      "You have experienced a positive therapeutic outcome on your current drug for at least 90 days"
+    ],
+    "planTypesCovered": "State-regulated health benefit plans subject to Oregon insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Oregon explicitly protects a \"stable patient\": if you are already doing well on a drug, a new plan year or formulary change cannot force you to switch and restart step therapy.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "SC",
+    "name": "South Carolina",
+    "hasLaw": false,
+    "sourceUrl": "https://www.scstatehouse.gov/code/title38.php",
+    "notes": "No dedicated step therapy override statute was identified in South Carolina Code Title 38 (Insurance) despite repeated searches; only pending bills addressing step therapy in the context of cost-sharing and appeals were found.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "SD",
+    "name": "South Dakota",
+    "hasLaw": true,
+    "citation": "S.D. Codified Laws §§ 58-17H-53 to 58-17H-55",
+    "sourceUrl": "https://sdlegislature.gov/Statutes/58-17H-55",
+    "standardResponseHours": 0,
+    "standardResponseNote": "The research reviewed confirmed these sections are titled \"Step therapy protocols,\" \"Step therapy protocols, process, transparency,\" and \"Step therapy override exceptions,\" but could not confirm the specific response-time deadline; do not assume a common 72-hour standard applies here without checking the statute directly",
+    "urgentResponseHours": 0,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "Not confirmed against the statute text; South Dakota's exact exception criteria were not available in the research reviewed"
+    ],
+    "planTypesCovered": "State-regulated health carriers subject to South Dakota insurance law (Title 58, Chapter 17H, Utilization Review and Benefit Determinations).",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "This entry is less complete than others in this list: the exact exception criteria and response-time deadline could not be confirmed against the statute text directly and are deliberately left unstated rather than guessed.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "UT",
+    "name": "Utah",
+    "hasLaw": true,
+    "citation": "Utah Code Ann. § 26B-3-105",
+    "sourceUrl": "https://law.justia.com/codes/utah/title-26b/chapter-3/part-1/section-105/",
+    "standardResponseHours": 0,
+    "standardResponseNote": "The provisions confirmed apply to Medicaid prior authorization, not a fixed hours-based deadline for private insurance",
+    "urgentResponseHours": 0,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "You already tried and failed at least one preferred drug in the class, with details of what was tried and why it was discontinued",
+      "There is documented evidence of a potential drug interaction",
+      "The required drug is contraindicated for you",
+      "There is objective clinical evidence you are at high risk of adverse events",
+      "You are a new or existing Medicaid client already stabilized on a non-preferred drug"
+    ],
+    "planTypesCovered": "Utah Medicaid. Utah Medicaid may not require step therapy for immunosuppressive drugs without provider and patient consent.",
+    "planTypesExcluded": "The research reviewed did not identify a comparable step therapy override statute for private, commercial insurance in Utah; self-funded ERISA employer plans are separately outside state authority regardless.",
+    "notes": "Unlike most other states in this list, Utah's confirmed statute is Medicaid-specific rather than a general private-insurance step therapy override law.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "VT",
+    "name": "Vermont",
+    "hasLaw": true,
+    "citation": "8 V.S.A. § 4089i",
+    "sourceUrl": "https://legislature.vermont.gov/statutes/section/08/107/04089i",
+    "standardResponseHours": 48,
+    "standardResponseNote": "2 business days for a completed request",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause an adverse reaction or physical or mental harm",
+      "The required drug is expected to be ineffective based on your known clinical history and condition",
+      "You already tried the required drug (or one in the same pharmacologic class or with the same mechanism of action) under any plan, and it was discontinued for lack of efficacy or effectiveness, diminished effect, or an adverse event",
+      "You are stable on a drug selected by your treating provider for the condition"
+    ],
+    "planTypesCovered": "State-regulated health insurance plans subject to Vermont insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Insurers must acknowledge receipt and flag missing information within 24 hours. Vermont separately bars step therapy protocols for substance use disorder treatment, including protocols requiring a documented FDA MedWatch trial.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "WA",
+    "name": "Washington",
+    "hasLaw": true,
+    "citation": "Wash. Rev. Code § 48.43.420",
+    "sourceUrl": "https://app.leg.wa.gov/rcw/default.aspx?cite=48.43.420",
+    "standardResponseHours": 72,
+    "standardResponseNote": "3 business days for standard requests",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "You already tried the required drug (or one in the same pharmacologic class or with the same mechanism of action) and it was discontinued for lack of efficacy",
+      "You are currently experiencing a positive therapeutic outcome on a different drug, and switching to the required drug may cause clinically predictable adverse reactions or physical or mental harm",
+      "The required drug is not in your best interest based on medical appropriateness: for example, it would create a barrier to your adherence to your care plan, negatively affect a comorbid condition, cause a predictable negative drug interaction, or reduce your ability to perform daily activities"
+    ],
+    "planTypesCovered": "State-regulated health plans subject to Washington insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "The insurer's 3-business-day response can be a grant, a denial, or a request for more information.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "WV",
+    "name": "West Virginia",
+    "hasLaw": true,
+    "citation": "W. Va. Code § 33-16-3aa",
+    "sourceUrl": "https://code.wvlegislature.gov/33-16-3AA/",
+    "standardResponseHours": 0,
+    "standardResponseNote": "The statute requires an \"expeditious\" decision; the research reviewed did not confirm a fixed number of hours or days",
+    "urgentResponseHours": 0,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause an adverse reaction or physical or mental harm",
+      "The required drug is expected to be ineffective based on your known clinical characteristics",
+      "You already tried the required drug (or one in the same pharmacologic class or with the same mechanism of action) under a current or previous plan, and it was discontinued for lack of efficacy or effectiveness, diminished effect, or an adverse event",
+      "The required drug is not in your best interest based on medical appropriateness"
+    ],
+    "planTypesCovered": "State-regulated health plan issuers and utilization review organizations subject to West Virginia insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Your plan must keep covering a prescription drug for your condition at least until the exception determination is made.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "WI",
+    "name": "Wisconsin",
+    "hasLaw": true,
+    "citation": "Wis. Stat. § 632.866",
+    "sourceUrl": "https://docs.legis.wisconsin.gov/document/statutes/632.866",
+    "standardResponseHours": 72,
+    "standardResponseNote": "3 business days of receipt of complete documentation",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "You already tried the required drug (or one in the same pharmacologic class or with the same mechanism of action) under a current or previous plan for a period allowing a positive treatment outcome, and your provider discontinued it for lack of efficacy or effectiveness, diminished effect, or an adverse event",
+      "You are stable on a drug selected by your provider for the condition"
+    ],
+    "planTypesCovered": "State-regulated insurers, pharmacy benefit managers, and utilization review organizations subject to Wisconsin insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Exigent-circumstance requests must be decided by the end of the next business day. If the deadline is missed, the exception is considered granted.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "WY",
+    "name": "Wyoming",
+    "hasLaw": true,
+    "citation": "Wyo. Stat. Ann. § 26-55-111",
+    "sourceUrl": "https://law.justia.com/codes/wyoming/title-26/chapter-55/section-26-55-102/",
+    "standardResponseHours": 120,
+    "standardResponseNote": "5 days for standard requests; the research reviewed did not confirm a separate expedited/urgent timeline in hours",
+    "urgentResponseHours": 0,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "Delayed treatment would cause irreversible consequences",
+      "The required treatment is contraindicated and is likely to cause an adverse reaction",
+      "The required treatment is likely to prevent you from working or performing daily activities",
+      "You are stable on your current medication"
+    ],
+    "planTypesCovered": "State-regulated insurers subject to Wyoming's Ensuring Transparency in Prior Authorization Act.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "You cannot be required to repeat a step therapy protocol for a drug (or a similar-efficacy drug in the same class) you already used successfully in the past.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "PA",
+    "name": "Pennsylvania",
+    "hasLaw": true,
+    "citation": "Act 146 of 2022, amending the Insurance Company Law of 1921 (40 P.S.)",
+    "sourceUrl": "https://law.justia.com/codes/pennsylvania/2022/act-146/",
+    "standardResponseHours": 336,
+    "standardResponseNote": "14 days for non-urgent requests",
+    "urgentResponseHours": 72,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "Your individualized clinical condition supports an exception to the plan's step therapy criteria, as evaluated by the insurer, Medicaid, or CHIP program"
+    ],
+    "planTypesCovered": "Commercial insurance plans, Medicaid, and CHIP subject to Pennsylvania insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Signed into law November 3, 2022. The research reviewed confirmed the response deadlines and that plans must evaluate exceptions individually, but did not turn up the itemized clinical criteria (contraindication, prior failure, etc.) as an enumerated list the way many other states specify; treat the single criterion above as a general standard rather than a complete list.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "TN",
+    "name": "Tennessee",
+    "hasLaw": true,
+    "citation": "Tenn. Code Ann. §§ 56-7-3501 to 56-7-3504",
+    "sourceUrl": "https://law.justia.com/codes/tennessee/title-56/chapter-7/",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "Not confirmed against the statute text; the research reviewed confirmed the process and deadlines exist but not the itemized list of clinical grounds for granting an exception"
+    ],
+    "planTypesCovered": "State-regulated health carriers, health benefit plans, and utilization review organizations subject to Tennessee insurance law.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "If the insurer does not respond within the deadline, the exception is granted. This entry is less complete than others in this list: the exact clinical exception criteria could not be confirmed against the statute text directly and are deliberately left unstated rather than guessed.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "RI",
+    "name": "Rhode Island",
+    "hasLaw": false,
+    "sourceUrl": "https://law.justia.com/codes/rhode-island/title-27/chapter-27-18-9/",
+    "notes": "Rhode Island General Laws Chapter 27-18.9 (Benefit Determination and Utilization Review Act) sets general timelines for insurer claim and appeal decisions, and a 2024 bill (H7822) amended its general pre-service claim procedures. However, the research reviewed did not confirm a dedicated statute setting step-therapy-specific exception criteria the way most other states in this list have. Legislation considered in 2026 appears aimed at adding explicit step therapy exception rights, which is itself evidence they do not yet clearly exist in current law.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "DC",
+    "name": "District of Columbia",
+    "hasLaw": false,
+    "sourceUrl": "https://code.dccouncil.gov/us/dc/council/laws/22-242",
+    "notes": "D.C. Law 22-242 (Behavioral Health Parity Act of 2018) bars step therapy and fail-first policies specifically for mental health and substance use disorder benefits, as part of parity requirements. The research reviewed did not identify a general step therapy override statute covering other conditions or medications, so this does not function as a general override right the way this tool otherwise reports.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "ME",
+    "name": "Maine",
+    "hasLaw": true,
+    "citation": "24-A M.R.S. § 4320-N",
+    "sourceUrl": "https://legislature.maine.gov/statutes/24-A/title24-Asec4320-N.html",
+    "standardResponseHours": 48,
+    "standardResponseNote": "72 hours, or 2 business days, whichever is less",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause an adverse reaction",
+      "The required drug is expected to be ineffective based on your known clinical characteristics",
+      "You already tried the required drug (or a similar one) without success",
+      "The required drug is not in your best interest based on medical necessity"
+    ],
+    "planTypesCovered": "State-regulated individual and group health plans.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "If the carrier does not grant or deny the request within the deadline, the exception is automatically granted.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "MA",
+    "name": "Massachusetts",
+    "hasLaw": true,
+    "citation": "Mass. Gen. Laws ch. 176O, § 12A",
+    "sourceUrl": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter176O/Section12A",
+    "standardResponseHours": 72,
+    "standardResponseNote": "3 business days after receiving all necessary medical information",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will cause adverse reactions or harm",
+      "The required drug is expected to be ineffective based on your clinical characteristics",
+      "You already tried the required drug (or same class/mechanism) and it failed or caused adverse effects",
+      "You are stable on your current drug and switching would likely cause harm"
+    ],
+    "planTypesCovered": "State-regulated carriers offering a policy that functions as a step therapy protocol, regardless of what it's called.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "If the carrier misses the deadline, the exception is automatically deemed granted.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "NY",
+    "name": "New York",
+    "hasLaw": true,
+    "citation": "N.Y. Ins. Law § 4903 / N.Y. Pub. Health Law § 4903",
+    "sourceUrl": "https://codes.findlaw.com/ny/insurance-law/isc-sect-4903/",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receiving supporting rationale and documentation",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated or will likely cause an adverse reaction or physical/mental harm",
+      "The required drug is expected to be ineffective based on your known clinical history",
+      "You already tried the required drug (or one in the same class / same mechanism of action) under a current or previous plan, and it was discontinued for lack of efficacy, diminished effect, or an adverse event"
+    ],
+    "planTypesCovered": "State-regulated individual and group health insurance / health benefit plans subject to utilization review.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute.",
+    "notes": "Urgent-case standard: used when the condition places the insured's health in serious jeopardy without the prescribed drug. Failure to decide within the deadline is deemed an override (i.e. the exception is granted).",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "TX",
+    "name": "Texas",
+    "hasLaw": true,
+    "citation": "Tex. Ins. Code § 1369.0546",
+    "sourceUrl": "https://law.justia.com/codes/texas/insurance-code/title-8/subtitle-e/chapter-1369/subchapter-b/section-1369-0546/",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": true,
+    "exceptionCriteria": [
+      "The required drug is contraindicated for you",
+      "You already tried the required drug and it was not effective, or you had an adverse event",
+      "The required drug is expected to be ineffective based on your known clinical characteristics",
+      "The prescribing provider reasonably believes denial makes death or serious harm probable (qualifies for the 24-hour urgent timeline)"
+    ],
+    "planTypesCovered": "State-regulated health benefit plans, including individual/group/blanket/franchise insurance policies and evidence-of-coverage documents from certain multiple employer welfare arrangements and nonprofit health corporations.",
+    "planTypesExcluded": "Self-funded employer plans governed by federal ERISA law are not covered by this state statute. Such plans follow federal rules and may, though are not required to, adopt similar procedures.",
+    "notes": "If the health benefit plan issuer does not deny the request before the deadline, the request is automatically considered granted.",
+    "lastVerified": "2026-07-18"
+  },
+  {
+    "code": "VA",
+    "name": "Virginia",
+    "hasLaw": true,
+    "citation": "Va. Code Ann. § 38.2-3407.9:05",
+    "sourceUrl": "https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3407.9:05/",
+    "standardResponseHours": 72,
+    "standardResponseNote": "72 hours of receipt, including weekend hours",
+    "urgentResponseHours": 24,
+    "autoGrantOnMissedDeadline": null,
+    "exceptionCriteria": [
+      "The required drug is contraindicated",
+      "The required drug would be ineffective based on your known clinical characteristics",
+      "You already tried the required drug under a current or previous health plan, and it was discontinued for lack of efficacy or effectiveness, diminished effect, or an adverse event",
+      "You are currently benefiting from a different drug for the same condition"
+    ],
+    "planTypesCovered": "Individual and group accident/sickness insurance, HMOs, and state employee health plans.",
+    "planTypesExcluded": "Medicare, Medicaid, CHIP, and self-funded ERISA employer plans are not covered by this state statute.",
+    "notes": "The statute text reviewed does not spell out a specific consequence for a missed deadline; patients can appeal a denial through the plan's normal appeal process.",
+    "lastVerified": "2026-07-18"
+  }
+]
